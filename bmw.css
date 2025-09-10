@@ -1,0 +1,159 @@
+/* styles.css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #f9f9f9;
+    padding: 10px 20px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #FF5733;
+}
+
+.navbar nav a {
+    margin: 0 10px;
+    color: #333;
+    text-decoration: none;
+}
+
+.navbar input[type="text"] {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.youtube-ad {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #FF5733;
+    color: white;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.youtube-ad button {
+    background: white;
+    color: #FF5733;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.car-details {
+    padding: 20px;
+}
+
+.car-details h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+}
+
+.rating span {
+    font-size: 18px;
+    color: gold;
+}
+
+.rating a {
+    margin-left: 5px;
+    color: #FF5733;
+    text-decoration: none;
+}
+
+.tabs a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.car-info {
+    display: flex;
+    margin-top: 20px;
+}
+
+.car-image img {
+    width: 300px;
+    height: auto;
+}
+
+.car-price {
+    margin-left: 20px;
+}
+
+.car-price p {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.car-price span {
+    font-size: 16px;
+    color: gray;
+}
+
+.car-price button {
+    display: block;
+    margin-bottom: 10px;
+    padding: 10px 20px;
+    border: none;
+    background: #FF5733;
+    color: white;
+    cursor: pointer;
+}
+
+.car-price .offers {
+    background: red;
+}
+
+.contact-info {
+    margin-top: 20px;
+}
+
+.contact-info p {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.contact-info a {
+    font-size: 20px;
+    color: #FF5733;
+    text-decoration: none;
+}
+
+.contact-info button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    background: #FF5733;
+    color: white;
+    cursor: pointer;
+}
+
+.ad-section {
+    background: #f0f0f0;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
